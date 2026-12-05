@@ -1,1 +1,0 @@
-# jangan-lelah-ada-abang
